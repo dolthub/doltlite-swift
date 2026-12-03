@@ -21,8 +21,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CDoltlite",
-            url: "https://github.com/dolthub/doltlite/releases/download/v0.51.17/doltlite-0.51.17.xcframework.zip",
-            checksum: "443ac307614796974146caae26d62479887ec00c9f00f673ecdf977e1a571a5a"
+            url: "https://github.com/dolthub/doltlite/releases/download/v0.51.18/doltlite-0.51.18.xcframework.zip",
+            checksum: "5ce5996d2562e8ba9575edd6024a1524c8b4b9dff1cd3c2dcb6763ef6c5e9985"
         ),
         .target(
             name: "Doltlite",
